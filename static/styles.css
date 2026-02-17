@@ -5,4 +5,6 @@ body{display:flex;align-items:center;justify-content:center;height:100vh;margin:
 .buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
 .btn{background:rgba(255,255,255,0.03);border:0;padding:18px;border-radius:10px;color:#e6edf3;font-size:18px;cursor:pointer;transition:all .12s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(2,6,23,.6)}
+.btn.operator{background:#ff8c00;color:#fff}
+.btn.operator:hover{background:#ff9e1a;box-shadow:0 6px 18px rgba(255,140,0,.4)}
 .btn.wide{grid-column:span 2}
